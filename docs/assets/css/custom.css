@@ -6,15 +6,11 @@
 }
 
 /* Navigation: only expand active parent section, collapse others */
-.sumi-nav-section:not(.is-active) > details {
-  /* Remove the open attribute behavior for non-active sections */
-}
-
+/* Users can still manually expand/collapse sections by clicking */
 .sumi-nav-section:not(.is-active) > details > ul {
   display: none;
 }
 
-/* Keep active section expanded */
-.sumi-nav-section.is-active > details > ul {
+.sumi-nav-section:not(.is-active) > details[open] > ul {
   display: block;
 }
