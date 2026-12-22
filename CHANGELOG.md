@@ -2,6 +2,41 @@
 
 All significant changes to the ΨORM repository are documented here.
 
+## [14.1] - December 2026
+
+### Added
+- **Static Site Infrastructure:** Complete MkDocs website with Sumi theme, deployed via GitHub Pages
+- **Custom Branding:** SORM logo integration, golden accent color (#D9A64A), dark blue backgrounds (#252b38)
+- **Landing Page:** Hero section with feature grids highlighting Entry Points and Evidence & Formalization
+- **Navigation Improvements:** 
+  - Reorganized sidebar: Core Thesis → Basics → Bridges → Master Index → Evidence & Insights → Notes → Musings → Neologisms → Glossary → Project
+  - Simplified section labels (removed "section-" and "Musing" prefixes)
+  - Collapsible navigation (only active section expanded)
+  - Project section with License, Contributing, Code of Conduct, Security, Changelog, Roadmap, and Publishing Guide
+- **Publishing Guide:** Comprehensive documentation for building, testing, and deploying the site (`docs/PUBLISHING.md`)
+- **Build Automation:** 
+  - `build-site.sh` script for local builds with automatic metadata file syncing
+  - GitHub Actions workflow for automated deployment
+  - Automatic syncing of root metadata files to `docs/` directory
+- **Bridge Enhancements:** Added "What to Read Next" links in Christian, Buddhism, Islam, and Hinduism bridges
+- **Styling:** 
+  - Centered dedication statements with serif font and subtle backgrounds
+  - Custom footer: "built with gratitude for mm by mtness and the machines"
+  - Dark mode support with SORM color scheme
+- **Logo Assets:** Added `logo/sorm-patch.webp` and `logo/sorm-patch-v2.webp`
+
+### Changed
+- **Notes Formatting:** Fixed consistency in metadata display (Date, Status, Related Concepts) across all field notes
+- **Requirements:** Updated to include `mkdocs-ng` and `mkdocs-sumi` dependencies
+- **GitHub Pages Configuration:** Configured to deploy from GitHub Actions instead of branch
+- **Project Section:** Reordered to place License first
+
+### Technical Details
+- Site URL: https://mtness.github.io/SORM/
+- Theme: Sumi (MkDocs NG)
+- Automated deployment via GitHub Actions on push to `feature/static-site`
+- Metadata files (CONTRIBUTING.md, SECURITY.md, etc.) automatically synced from root to `docs/` during build
+
 ## [14.0] - October 2026
 
 ### Added
