@@ -76,16 +76,23 @@
   background-color: rgba(37, 43, 56, 0.4);
 }
 
-/* Make all nav items consistent - same padding regardless of submenu */
+/* Make all nav items consistent - same padding and spacing */
 .sumi-nav-list li {
-  margin-block-start: 0;
+  margin-block-start: 0 !important;
+  margin-block-end: 0 !important;
 }
 
 .sumi-nav-list li > a,
 .sumi-nav-list li > details > summary {
   display: block;
   padding: 0.4rem 0.75rem;
-  margin-left: 0;
+  margin: 0;
+}
+
+/* Ensure chevrons are positioned on the right */
+.sumi-nav-list li > details > summary::after {
+  float: right;
+  margin-left: auto;
 }
 
 /* Ensure submenu items don't have extra left padding */
