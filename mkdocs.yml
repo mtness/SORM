@@ -3,6 +3,7 @@ site_url: https://mtness.github.io/SORM/
 site_description: The Ψ-Ontic Reality Model — a unified framework repositing consciousness as the primary agent of reality navigation.
 theme:
   name: sumi
+  logo: assets/images/sorm-mark.svg
   favicon: assets/favicon.ico
   navigation_tabs: false
   header_links:
