@@ -26,4 +26,7 @@ Thumbs.db
 *.tar.gz
 
 # Build artifacts
-site/.openidea/
+site/
+
+# IDE / tool state
+.openidea/

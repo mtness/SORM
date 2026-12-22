@@ -233,9 +233,9 @@ This document is a bridge. It is an invitation to explore — not to abandon. Th
 
 ## What to Read Next
 
-1. **Core Thesis** — A 1-2 page summary of ΨORM's central claims.
-2. **Section VIII: The Ontology of Consciousness** — The foundational ontology (quanta, garbons, swales, soul).
-3. **Section IX: Death and Continuity** — What happens when the body ceases.
+1. **[Core Thesis](../core-thesis.md)** — A 1-2 page summary of ΨORM's central claims.
+2. **[Section VIII: The Ontology of Consciousness](../sections/section-08-ontology-of-consciousness.md)** — The foundational ontology (quanta, garbons, swales, soul).
+3. **[Section IX: Death and Continuity](../sections/section-09-death-and-continuity.md)** — What happens when the body ceases.
 4. **MASTER-INDEX.md** — Complete navigation to all 32 sections.
 
 *This document is dedicated to all those who seek Allah — and who find that the journey is as important as the destination.*

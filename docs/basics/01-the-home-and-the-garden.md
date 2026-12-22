@@ -5,22 +5,6 @@
 
 ---
 
-## Welcome
-
-Welcome to the Basics.
-
-If you have opened the main SORM document, you might have seen words like *ektoplax, frequenbasin, archetopos,* or *phantembryon*. Those words are important for a precise scientific understanding of the framework, but they can be a lot to absorb all at once.
-
-This folder is different. 
-
-This folder is designed for simplicity. It is designed for the beginner, the curious, the spiritual seeker, or the materialist who just wants to know what on earth this model is talking about. 
-
-Simplicity is the accelerator of education. Before we can understand the mechanics, we need an anchor. We need a simple metaphor that our brain can hold onto.
-
-Here is the simplest way to understand ΨORM.
-
----
-
 ## The Two Realms: The Home and the Garden
 
 For our consciousness, the configuration space consists of two primary experiences: **The Home** and **The Garden**.

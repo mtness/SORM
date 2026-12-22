@@ -124,8 +124,8 @@ For in-text citations: (Vannrox, 2026)
 | XXIV | Applied Frequency Modulation | [Section XXIV](sections/section-24-applied-frequency-modulation.md) |
 | XXV | Remote Viewing as Applied Consciousness Navigation | [Section XXV](sections/section-25-remote-viewing.md) |
 | XXVI | The Topography of the Configuration Space | [Section XXVI](sections/section-26-topography.md) |
-| XXVII | Discrete States of Consciousness as Frequency Basins | [Section XXVII](sections/section-27-Discrete-States-of-Consciousness-as-Frequency-Basins.md) |
-| XXVIII | The Non-Physical State | [Section XXVIII](sections/section-28-The-Non-Physical-State.md) |
+| XXVII | Discrete States of Consciousness as Frequency Basins | [Section XXVII](sections/section-27-Discrete%20States%20of%20Consciousness%20as%20Frequency%20Basins.md) |
+| XXVIII | The Non-Physical State | [Section XXVIII](sections/section-28-The%20Non-Physical%20State%20%E2%80%94%20A%20Client-Mapped%20Geography%20of%20Heaven.md) |
 | XXIX | The Council of Elders and Karmic Review | [Section XXIX](sections/section-29-The-Council-of-Elders-and-Karmic-Review.md) |
 | XXX | Soul Specializations | [Section XXX](sections/section-30-Soul-Specializations-The-Roles-of-Advanced-Souls.md) |
 | XXXI | The Ring of Destiny | [Section XXXI](sections/section-31-The-Ring-of-Destiny-Life-Selection-and-Body-Choice.md) |
