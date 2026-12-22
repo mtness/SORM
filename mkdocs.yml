@@ -127,6 +127,13 @@ nav:
     - synnoet: neologisms/symnoet.md
     - ectophore: neologisms/Ectophore.md
   - Glossary: glossary.md
+  - Project:
+    - Contributing: CONTRIBUTING.md
+    - Code of Conduct: CODE_OF_CONDUCT.md
+    - Security: SECURITY.md
+    - Changelog: CHANGELOG.md
+    - Roadmap: ROADMAP.md
+    - License: LICENSE.md
 markdown_extensions:
   - pymdownx.arithmatex:
       generic: true
