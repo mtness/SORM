@@ -29,13 +29,6 @@
   --sumi-selection: color-mix(in srgb, var(--sumi-accent) 20%, transparent);
 }
 
-/* Light mode text color: SORM dark blue (#252b38) */
-:root {
-  --sumi-fg: #252b38;
-  --sumi-fg-2: #3d4556;
-  --sumi-fg-3: #5a6478;
-}
-
 /* Dark mode background: SORM dark blue (#252b38) */
 [data-md-color-scheme="slate"] {
   --sumi-bg: #252b38;
