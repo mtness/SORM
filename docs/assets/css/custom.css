@@ -46,3 +46,13 @@
   --sumi-fg-2: #bbb6ac;
   --sumi-fg-3: #8f8a80;
 }
+
+/* Custom footer text */
+.sumi-credit {
+  font-size: 0;
+}
+
+.sumi-credit::after {
+  content: "built with gratitude by mtness and the machines";
+  font-size: 0.75rem;
+}
