@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>SORM — ΨORM star mark</title>
+  <desc>Two four-point navigation stars, one rotated 45 degrees: two consciousness vectors in partial frequency alignment.</desc>
+  <path d="M256 60 Q270 242 452 256 Q270 270 256 452 Q242 270 74 256 Q242 242 256 60 Z" fill="#D9A64A" transform="rotate(45 256 256)"/>
+  <path d="M256 60 Q270 242 452 256 Q270 270 256 452 Q242 270 74 256 Q242 242 256 60 Z" fill="#E9EEF6"/>
+</svg>
