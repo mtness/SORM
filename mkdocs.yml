@@ -139,3 +139,5 @@ site_dir: site
 repo_url: https://github.com/mtness/SORM
 extra_javascript:
   - javascripts/mathjax.js
+extra_css:
+  - assets/css/custom.css

@@ -1,0 +1,6 @@
+/* Responsive features grid: 3 columns → 1 column (skip 2-column intermediate) */
+@media (max-width: 768px) {
+  .sumi-features {
+    grid-template-columns: 1fr !important;
+  }
+}
