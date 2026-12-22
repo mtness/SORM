@@ -237,7 +237,8 @@ This DOI ensures that the work remains accessible and citable even if GitHub cha
 
 ## Contact
 
-This repository is maintained by Robert Vannrox. For inquiries regarding the work, contact through the blog at [metallicman.com](https://metallicman.com).
+This repository is maintained by Robert Vannrox.  
+For inquiries regarding the work, contact through the blog at [metallicman.com](https://metallicman.com).
 
 ---
 
