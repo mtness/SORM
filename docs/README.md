@@ -19,6 +19,7 @@ sections:
   - type: features
     eyebrow: "Explore ΨORM"
     title: "Entry Points"
+    columns: 4
     items:
       - {icon: book, title: "Core Thesis", text: "1–2 page summary of the central claims, differentiators, and testable predictions.", link: core-thesis.md}
       - {icon: compass, title: "Master Index", text: "Complete navigation to all 33 canonical sections, parts, and supplementary materials.", link: MASTER-INDEX.md}
@@ -31,6 +32,7 @@ sections:
   - type: features
     eyebrow: "For the Skeptical Reader"
     title: "Evidence & Formalization"
+    columns: 3
     items:
       - {icon: sigma, title: "Mathematical Formalization", text: "Numbered equations and derivations.", link: mathematical-formalization.md}
       - {icon: target, title: "Predictions", text: "Consolidated falsifiable predictions.", link: predictions.md}
