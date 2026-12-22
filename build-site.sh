@@ -25,4 +25,8 @@ mkdocs build --strict --site-dir=site
 echo "✓ Build complete!"
 echo ""
 echo "To preview locally, run:"
+echo "  source ~/gh-venv/bin/activate"
 echo "  mkdocs serve"
+echo ""
+echo "Or use the serve script:"
+echo "  ./serve-site.sh"
