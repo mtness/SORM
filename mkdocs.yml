@@ -12,6 +12,7 @@ theme:
     - {text: Master Index, link: MASTER-INDEX.md}
     - {text: Glossary, link: glossary.md}
 nav:
+  - Core Thesis: core-thesis.md
   - Basics:
     - Basics overview: basics/README.md
     - 02 the vehicle and the driver: basics/02-the-vehicle-and-the-driver.md
