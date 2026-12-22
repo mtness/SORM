@@ -56,3 +56,11 @@
   content: "built with gratitude by mtness and the machines";
   font-size: 0.75rem;
 }
+
+/* Center dedication statements */
+.md-content p:last-child em:only-child,
+.sumi-article p:last-child em:only-child {
+  display: block;
+  text-align: center;
+  font-style: italic;
+}
