@@ -1,3 +1,4 @@
-mkdocs-material
+mkdocs-ng
+mkdocs-sumi
 pymdown-extensions
 mkdocs-redirects
