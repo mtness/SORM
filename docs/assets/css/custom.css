@@ -21,3 +21,10 @@
   overflow: hidden;
   text-overflow: ellipsis;
 }
+
+/* Custom accent color: SORM golden (#D9A64A) for both light and dark modes */
+:root {
+  --sumi-accent: #D9A64A;
+  --sumi-accent-ink: color-mix(in srgb, var(--sumi-accent) 88%, #000);
+  --sumi-selection: color-mix(in srgb, var(--sumi-accent) 20%, transparent);
+}
