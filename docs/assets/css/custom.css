@@ -84,15 +84,20 @@
 
 .sumi-nav-list li > a,
 .sumi-nav-list li > details > summary {
-  display: block;
+  display: flex;
+  align-items: center;
   padding: 0.4rem 0.75rem;
   margin: 0;
 }
 
-/* Ensure chevrons are positioned on the right */
-.sumi-nav-list li > details > summary::after {
-  float: right;
+/* Position SVG chevrons on the right using flexbox */
+.sumi-nav-list li > details > summary {
+  justify-content: space-between;
+}
+
+.sumi-nav-list li > details > summary .sumi-chevron {
   margin-left: auto;
+  flex-shrink: 0;
 }
 
 /* Ensure submenu items don't have extra left padding */
