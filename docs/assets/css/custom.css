@@ -77,6 +77,10 @@
 }
 
 /* Make all nav items consistent - same padding regardless of submenu */
+.sumi-nav-list li {
+  margin-block-start: 0;
+}
+
 .sumi-nav-list li > a,
 .sumi-nav-list li > details > summary {
   display: block;
