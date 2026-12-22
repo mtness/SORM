@@ -14,3 +14,10 @@
 .sumi-nav-section:not(.is-active) > details[open] > ul {
   display: block;
 }
+
+/* Prevent two-line titles in navigation */
+.sumi-nav-list a {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
