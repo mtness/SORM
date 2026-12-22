@@ -27,6 +27,11 @@
   --sumi-accent: #D9A64A;
   --sumi-accent-ink: color-mix(in srgb, var(--sumi-accent) 88%, #000);
   --sumi-selection: color-mix(in srgb, var(--sumi-accent) 20%, transparent);
+  
+  /* Light mode text color: SORM dark blue (#252b38) */
+  --sumi-fg: #252b38;
+  --sumi-fg-2: #3d4556;
+  --sumi-fg-3: #5a6478;
 }
 
 /* Dark mode background: SORM dark blue (#252b38) */
@@ -35,4 +40,9 @@
   --sumi-bg-elev: #2d3441;
   --sumi-bg-soft: #1e2430;
   --sumi-bg-sunken: #1a1f2a;
+  
+  /* Restore dark mode text colors (light text on dark background) */
+  --sumi-fg: #ebe8e2;
+  --sumi-fg-2: #bbb6ac;
+  --sumi-fg-3: #8f8a80;
 }
