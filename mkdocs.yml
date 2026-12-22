@@ -9,21 +9,18 @@ theme:
     - {text: Core Thesis, link: core-thesis.md}
     - {text: Basics, link: basics/README.md}
     - {text: Master Index, link: MASTER-INDEX.md}
-    - {text: Mathematical Formalization, link: mathematical-formalization.md}
-    - {text: Case Studies, link: case-studies.md}
-    - {text: Ah-Hah, link: ah-hah.md}
-    - {text: Predictions, link: predictions.md}
     - {text: Bridges, link: bridges-overview.md}
     - {text: Glossary, link: glossary.md}
 nav:
   - Home: README.md
   - Core Thesis: core-thesis.md
   - Master Index: MASTER-INDEX.md
-  - Case Studies: case-studies.md
   - Glossary: glossary.md
-  - Predictions: predictions.md
-  - Ah-Hah: ah-hah.md
-  - Mathematical Formalization: mathematical-formalization.md
+  - Evidence & Insights:
+    - Case Studies: case-studies.md
+    - Ah-Hah: ah-hah.md
+    - Predictions: predictions.md
+    - Mathematical Formalization: mathematical-formalization.md
   - Bridges:
     - Agnosticism-Atheism: "bridges/Agnosticism-Atheism bridge.md"
     - Baha'i: "bridges/Baha'i bridge.md"
