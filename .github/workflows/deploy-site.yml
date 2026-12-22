@@ -31,6 +31,15 @@ jobs:
         run: |
           pip install --quiet -r requirements.txt
 
+      - name: Sync metadata files to docs
+        run: |
+          cp CONTRIBUTING.md docs/CONTRIBUTING.md
+          cp SECURITY.md docs/SECURITY.md
+          cp CHANGELOG.md docs/CHANGELOG.md
+          cp ROADMAP.md docs/ROADMAP.md
+          cp CODE_OF_CONDUCT.md docs/CODE_OF_CONDUCT.md
+          cp LICENSE docs/LICENSE.md
+
       - name: Build site
         run: mkdocs build --strict --site-dir=site
 
