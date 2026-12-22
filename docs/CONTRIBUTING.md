@@ -65,7 +65,7 @@ If you use AI to assist with your contribution, you must include the following i
 
 ---
 
-### Why This Policy even Exists
+### Why This Policy Exists
 
 ΨORM is a seed document. It is intended to grow — but it must grow from its own roots. External influences that are not compatible with the model will be rejected, regardless of the tool used to generate them.
 

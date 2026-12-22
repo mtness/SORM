@@ -3,6 +3,7 @@
 All significant changes to the ΨORM repository are documented here.
 
 ## [14.1] - December 2026
+- **The Browsable Static Site Edition.** 
 
 ### Added
 - **Static Site Infrastructure:** Complete MkDocs website with Sumi theme, deployed via GitHub Pages

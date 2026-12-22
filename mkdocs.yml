@@ -133,6 +133,7 @@ nav:
     - Security: SECURITY.md
     - Contributing: CONTRIBUTING.md
     - Roadmap: ROADMAP.md
+    - Changelog: CHANGELOG.md
     - Publishing Guide: PUBLISHING.md
 markdown_extensions:
   - pymdownx.arithmatex:
