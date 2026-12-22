@@ -12,6 +12,7 @@ nav:
   - Glossary: glossary.md
   - Predictions: predictions.md
   - Ah-Hah: ah-hah.md
+  - Mathematical Formalization: mathematical-formalization.md
   - Bridges:
     - Agnosticism-Atheism: "bridges/Agnosticism-Atheism bridge.md"
     - Baha'i: "bridges/Baha'i bridge.md"
@@ -34,6 +35,84 @@ nav:
     - Stoicism: "bridges/Stoicism bridge.md"
     - Thelema-Crowley: "bridges/Thelema-Crowley bridge.md"
     - Witchcraft-Wicca: "bridges/Witchcraft-Wicca bridge.md"
+  - Basics:
+    - Basics overview: basics/README.md
+    - 02 the vehicle and the driver: basics/02-the-vehicle-and-the-driver.md
+    - 03 the travelers you meet: basics/03-the-travelers-you-meet.md
+    - 04 the school curriculum: basics/04-the-school-curriculum.md
+    - 05 the radio and the broadcast: basics/05-the-radio-and-the-broadcast.md
+  - Musings:
+    - Musing 01 the council of elders as garbons: musings/musing-01-the-council-of-elders-as-garbons.md
+    - Musing 02 karma as coherence not morality: musings/musing-02-karma-as-coherence-not-morality.md
+    - Musing 03 what are dreams: musings/musing-03-what-are-dreams.md
+    - Musing 04 experiencing and the primacy of consciousness: musings/musing-04-experiencing-and-the-primacy-of-consciousness.md
+    - Musing 05 the universe as a soul: musings/musing-05-the-universe-as-a-soul.md
+    - Musing 06 the universal garbon principle: musings/musing-06-the-universal-garbon-principle.md
+    - Musing 07 the generated template: musings/musing-07-the-generated-template.md
+    - Musing 08 the migration structure of death: musings/musing-08-the-migration-structure-of-death.md
+    - Musing 09 the external template: musings/musing-09-the-external-template.md
+    - Musing 10 the problem of the other: musings/musing-10-the-problem-of-the-other.md
+    - Musing 11 the mechanics of form: musings/musing-11-the-mechanics-of-form-why-do-ghosts-look-like-people.md
+    - Musing 12 the resonance envelope: musings/musing-12-the-resonance-envelope-the-psycho-sheath-as-the-attractor-basin.md
+  - Neologisms:
+    - psychosheath: neologisms/psychosheath.md
+    - frequenbasin: neologisms/frequenbasin.md
+    - archetopos: neologisms/archetopos.md
+    - ektoplax: neologisms/ektoplax.md
+    - corthexus: neologisms/corthexus.md
+    - phantembryon: neologisms/phantembryon.md
+    - propaedeutic: neologisms/propaedeutic.md
+    - protomnesis: neologisms/Protomnesis.md
+    - stasichora: neologisms/stasichora.md
+    - stasipore: neologisms/Stasipore.md
+    - synaesthetic: neologisms/synaesthetic.md
+    - synarmostasis: neologisms/Synarmostasis.md
+    - synnodosis: neologisms/Synnodosis.md
+    - thanataphasis: neologisms/Thanataphasis.md
+    - anchorysis: neologisms/Anchorysis.md
+    - toponarch: neologisms/toponarch.md
+    - basinostate: neologisms/Basinostate.md
+    - rhematopore: neologisms/rhematopore.md
+    - synnoet: neologisms/symnoet.md
+  - Notes:
+    - Momentum and Friction: notes/Momentum_and_Friction.md
+    - dc_notes: notes/dc_notes.md
+    - neologism_notes: notes/neologism_notes.md
+  - Sections:
+    - section-01 introduction: sections/section-01-introduction.md
+    - section-02 intellectual ancestry: sections/section-02-intellectual-ancestry.md
+    - section-03 foundational claims: sections/section-03-foundational-claims.md
+    - section-04 grounding in mainstream physics: sections/section-04-grounding-in-mainstream-physics.md
+    - section-05 mathematical formalization: sections/section-05-mathematical-formalization.md
+    - section-06 falsifiability: sections/section-06-falsifiability.md
+    - section-07 shared reality: sections/section-07-shared-reality.md
+    - section-08 ontology of consciousness: sections/section-08-ontology-of-consciousness.md
+    - section-09 death and continuity: sections/section-09-death-and-continuity.md
+    - section-10 sine wave duty cycle: sections/section-10-sine-wave-duty-cycle.md
+    - section-11 heaven nirvana: sections/section-11-heaven-nirvana.md
+    - section-12 practical implications: sections/section-12-practical-implications.md
+    - section-13 future work: sections/section-13-future-work.md
+    - section-14 genesis: sections/section-14-genesis.md
+    - section-15 comparative analysis: sections/section-15-comparative-analysis.md
+    - section-16 travelers anomalies: sections/section-16-travelers-anomalies.md
+    - section-17 anomalous phenomena: sections/section-17-anomalous-phenomena.md
+    - section-18 reduced filtering: sections/section-18-reduced-filtering.md
+    - section-19 dropping the filter: sections/section-19-dropping-the-filter.md
+    - section-20 group vector shifts: sections/section-20-group-vector-shifts.md
+    - section-21 overlapping attractor basins: sections/section-21-overlapping-attractor-basins.md
+    - section-22 intentional frequency shift: sections/section-22-intentional-frequency-shift.md
+    - section-23 frequency alignment group vectors: sections/section-23-frequency-alignment-group-vectors.md
+    - section-24 applied frequency modulation: sections/section-24-applied-frequency-modulation.md
+    - section-25 remote viewing: sections/section-25-remote-viewing.md
+    - section-26 topography: sections/section-26-topography.md
+    - section-27 discrete states of consciousness as frequency basins: "sections/section-27-Discrete States of Consciousness as Frequency Basins.md"
+    - section-28 the non-physical state: "sections/section-28-The Non-Physical State — A Client-Mapped Geography of Heaven.md"
+    - section-29 council of elders and karmic review: sections/section-29-The-Council-of-Elders-and-Karmic-Review.md
+    - section-30 soul specializations: sections/section-30-Soul-Specializations-The-Roles-of-Advanced-Souls.md
+    - section-31 ring of destiny: sections/section-31-The-Ring-of-Destiny-Life-Selection-and-Body-Choice.md
+    - section-32 colors of souls: sections/section-32-The-Colors-of-Souls-and-Levels-of-Development.md
+    - section-33 experience of consciousness at death: sections/section-33-The-Experience-of-Consciousness-at-Death.md
+    - section-33A the friend who moved on: sections/section-33A-the-friend-who-moved-on.md
 markdown_extensions:
   - pymdownx.arithmatex:
       generic: true

@@ -24,3 +24,6 @@ Thumbs.db
 # Release artifacts (if any)
 *.zip
 *.tar.gz
+
+# Build artifacts
+site/
