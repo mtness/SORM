@@ -95,7 +95,10 @@
 /* Expandable sections: position chevron on the right */
 .sumi-nav-list li > details > summary {
   justify-content: space-between;
-  padding-right: 1rem;
+}
+
+.sumi-nav-section .sumi-nav-toggle {
+  right: 1rem;
 }
 
 .sumi-nav-list li > details > summary .sumi-chevron {
