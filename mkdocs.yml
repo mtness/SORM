@@ -20,6 +20,7 @@ nav:
     - 04 the school curriculum: basics/04-the-school-curriculum.md
     - 05 the radio and the broadcast: basics/05-the-radio-and-the-broadcast.md
   - Bridges:
+    - Bridges Overview: bridges-overview.md
     - Agnosticism-Atheism: "bridges/Agnosticism-Atheism bridge.md"
     - Baha'i: "bridges/Baha'i bridge.md"
     - Buddhism: "bridges/Buddhism bridge.md"
@@ -41,7 +42,6 @@ nav:
     - Stoicism: "bridges/Stoicism bridge.md"
     - Thelema-Crowley: "bridges/Thelema-Crowley bridge.md"
     - Witchcraft-Wicca: "bridges/Witchcraft-Wicca bridge.md"
-    - Bridges Overview: bridges-overview.md
     - Science (Empirical): "bridges/Science (Empirical) bridge.md"
   - Master Index:
     - Overview: MASTER-INDEX.md
@@ -79,6 +79,10 @@ nav:
     - section-32 colors of souls: sections/section-32-The-Colors-of-Souls-and-Levels-of-Development.md
     - section-33 experience of consciousness at death: sections/section-33-The-Experience-of-Consciousness-at-Death.md
     - section-33A the friend who moved on: sections/section-33A-the-friend-who-moved-on.md
+  - Case Studies: case-studies.md
+  - Ah-Hah: ah-hah.md
+  - Predictions: predictions.md
+  - Mathematical Formalization: mathematical-formalization.md
   - Notes:
     - Notes overview: notes/README.md
     - Momentum and Friction: notes/Momentum_and_Friction.md
