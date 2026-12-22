@@ -1,55 +1,58 @@
+---
+template: landing.html
+hero:
+  eyebrow: "Version 14.1 · Lexicon & Architecture Edition"
+  title: "SORM: The Ψ-Ontic Reality Model"
+  text: >-
+    A unified framework that repositions consciousness as the primary agent
+    of reality navigation. Time is not fundamental; consciousness is the
+    navigator; reality is frequency synchronization. Falsifiable, testable,
+    and grounded in a coherent ontology.
+  badges:
+    - {text: "CC BY-SA 4.0"}
+    - {text: "DOI 10.5281/zenodo.23617744"}
+  actions:
+    - {text: "Start with the Basics", link: basics/README.md, primary: true}
+    - {text: "Core Thesis", link: core-thesis.md}
+    - {text: "Master Index", link: MASTER-INDEX.md}
+sections:
+  - type: features
+    eyebrow: "Explore ΨORM"
+    title: "Entry Points"
+    items:
+      - {icon: book, title: "Core Thesis", text: "1–2 page summary of the central claims, differentiators, and testable predictions.", link: core-thesis.md}
+      - {icon: compass, title: "Master Index", text: "Complete navigation to all 33 canonical sections, parts, and supplementary materials.", link: MASTER-INDEX.md}
+      - {icon: library, title: "Glossary", text: "Definitions of key terms, including operational definitions.", link: glossary.md}
+      - {icon: sigma, title: "Mathematical Formalization", text: "Standalone document with numbered equations and derivations.", link: mathematical-formalization.md}
+      - {icon: target, title: "Predictions", text: "Consolidated table of falsifiable predictions.", link: predictions.md}
+      - {icon: lightbulb, title: "Ah-Hah", text: "Summary of Ah-Hah moments — the key insights in one place.", link: ah-hah.md}
+      - {icon: flask, title: "Case Studies", text: "Anonymized observations from applied practices.", link: case-studies.md}
+      - {icon: globe, title: "Bridges", text: "Accessible introductions to ΨORM for different worldviews and traditions.", link: bridges-overview.md}
+  - type: features
+    eyebrow: "For the Skeptical Reader"
+    title: "Evidence & Formalization"
+    items:
+      - {icon: sigma, title: "Mathematical Formalization", text: "Numbered equations and derivations.", link: mathematical-formalization.md}
+      - {icon: target, title: "Predictions", text: "Consolidated falsifiable predictions.", link: predictions.md}
+      - {icon: check, title: "Case Studies", text: "Applied observations.", link: case-studies.md}
+  - type: content
+    title: "About This Work"
+    markdown: |
+      This repository contains the complete seed document for the
+      Ψ-Ontic Reality Model (ΨORM), a unified framework that repositions
+      consciousness as the primary agent of reality navigation.
+
+      **Author:** Robert Vannrox  
+      **License:** CC BY-SA 4.0  
+      **DOI:** [10.5281/zenodo.23617744](https://doi.org/10.5281/zenodo.23617744)
+
+      This work is not a hobby. It is not a commercial product. It is a legacy —
+      a structural gift to future generations. It is intended to be discovered,
+      studied, and refined long after the author has departed.
+
+      ---
+
+      *This work is dedicated to future generations. May it serve them well.*
+---
+
 # SORM: The Ψ-Ontic Reality Model
-
-**Version:** 14.1 (Lexicon & Architecture Edition)  
-**Author:** Robert Vannrox    
-**Date:** October 2026  
-**License:** CC BY-SA 4.0  
-**DOI:** [10.5281/zenodo.23617744](https://doi.org/10.5281/zenodo.23617744)
-
-![DOI badge](https://zenodo.org/badge/DOI/10.5281/zenodo.23617744.svg)
-
----
-
-## Overview
-
-ΨORM proposes that time is not fundamental, but emerges from consciousness illuminating a static set of frozen moments. Consciousness is an active quantum waveform that navigates reality through frequency synchronization with a biological receiver (the brain and body). Reality is an emergent property of frequency alignment between consciousness vectors. The framework is falsifiable, testable, and grounded in a coherent ontology spanning quanta, garbons, souls, and consciousness.
-
----
-
-## Where to Start
-
-If you are new to SORM: **Start with the [Basics](./basics/README.md)**. It uses simple metaphors (The Home and the Garden) to explain the core mechanics without technical jargon.
-
-### Entry Points
-
-- [Core Thesis](./core-thesis.md) — 1–2 page summary of the central claims, differentiators, and testable predictions.
-- [Master Index](./MASTER-INDEX.md) — Complete navigation to all sections, parts, and supplementary materials.
-- [Glossary](./glossary.md) — Definitions of key terms, including operational definitions.
-- [Mathematical Formalization](./mathematical-formalization.md) — Standalone document with numbered equations and derivations.
-- [Predictions](./predictions.md) — Consolidated table of falsifiable predictions.
-- [Ah-Hah](./ah-hah.md) — Summary of Ah-Hah moments.
-- [Case Studies](./case-studies.md) — Anonymized observations from applied practices.
-- [Bridges Overview](./bridges-overview.md) — Accessible introductions to ΨORM for different worldviews.
-
-For tradition-specific readers, start with the matching bridge listed in [Bridges Overview](./bridges-overview.md).
-
----
-
-## License
-
-This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License.
-
-You are free to:
-- **Share** — copy and redistribute the material in any medium or format.
-- **Adapt** — remix, transform, and build upon the material for any purpose.
-
-Under the following terms:
-- **Attribution** — You must give appropriate credit, provide a link to the license, and indicate if changes were made.
-- **ShareAlike** — If you remix, transform, and build upon the material, you must distribute the material under the same license.
-
-Full license text is available at:  
-[https://creativecommons.org/licenses/by-sa/4.0/](https://creativecommons.org/licenses/by-sa/4.0/)
-
----
-
-*This work is dedicated to future generations. May it serve them well.*

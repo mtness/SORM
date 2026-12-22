@@ -4,6 +4,17 @@ site_description: The Ψ-Ontic Reality Model — a unified framework repositing 
 theme:
   name: sumi
   favicon: assets/favicon.ico
+  navigation_tabs: false
+  header_links:
+    - {text: Core Thesis, link: core-thesis.md}
+    - {text: Basics, link: basics/README.md}
+    - {text: Master Index, link: MASTER-INDEX.md}
+    - {text: Mathematical Formalization, link: mathematical-formalization.md}
+    - {text: Case Studies, link: case-studies.md}
+    - {text: Ah-Hah, link: ah-hah.md}
+    - {text: Predictions, link: predictions.md}
+    - {text: Bridges, link: bridges-overview.md}
+    - {text: Glossary, link: glossary.md}
 nav:
   - Home: README.md
   - Core Thesis: core-thesis.md
@@ -35,6 +46,8 @@ nav:
     - Stoicism: "bridges/Stoicism bridge.md"
     - Thelema-Crowley: "bridges/Thelema-Crowley bridge.md"
     - Witchcraft-Wicca: "bridges/Witchcraft-Wicca bridge.md"
+    - Bridges Overview: bridges-overview.md
+    - Science (Empirical): "bridges/Science (Empirical) bridge.md"
   - Basics:
     - Basics overview: basics/README.md
     - 02 the vehicle and the driver: basics/02-the-vehicle-and-the-driver.md
@@ -42,6 +55,7 @@ nav:
     - 04 the school curriculum: basics/04-the-school-curriculum.md
     - 05 the radio and the broadcast: basics/05-the-radio-and-the-broadcast.md
   - Musings:
+    - Musings overview: musings/README.md
     - Musing 01 the council of elders as garbons: musings/musing-01-the-council-of-elders-as-garbons.md
     - Musing 02 karma as coherence not morality: musings/musing-02-karma-as-coherence-not-morality.md
     - Musing 03 what are dreams: musings/musing-03-what-are-dreams.md
@@ -55,6 +69,7 @@ nav:
     - Musing 11 the mechanics of form: musings/musing-11-the-mechanics-of-form-why-do-ghosts-look-like-people.md
     - Musing 12 the resonance envelope: musings/musing-12-the-resonance-envelope-the-psycho-sheath-as-the-attractor-basin.md
   - Neologisms:
+    - Neologisms overview: neologisms/README.md
     - psychosheath: neologisms/psychosheath.md
     - frequenbasin: neologisms/frequenbasin.md
     - archetopos: neologisms/archetopos.md
@@ -74,7 +89,9 @@ nav:
     - basinostate: neologisms/Basinostate.md
     - rhematopore: neologisms/rhematopore.md
     - synnoet: neologisms/symnoet.md
+    - ectophore: neologisms/Ectophore.md
   - Notes:
+    - Notes overview: notes/README.md
     - Momentum and Friction: notes/Momentum_and_Friction.md
     - dc_notes: notes/dc_notes.md
     - neologism_notes: notes/neologism_notes.md
