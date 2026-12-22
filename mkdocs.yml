@@ -134,6 +134,7 @@ nav:
     - Changelog: CHANGELOG.md
     - Roadmap: ROADMAP.md
     - License: LICENSE.md
+    - Publishing Guide: PUBLISHING.md
 markdown_extensions:
   - pymdownx.arithmatex:
       generic: true
