@@ -75,3 +75,13 @@
 [data-md-color-scheme="slate"] .sumi-article p:last-child em:only-child {
   background-color: rgba(37, 43, 56, 0.4);
 }
+
+/* Make regular nav items look like submenu items (without chevron) */
+.sumi-nav-list li:not(:has(ul)) {
+  padding-left: 1rem;
+}
+
+.sumi-nav-list li:not(:has(ul)) > a {
+  display: block;
+  padding: 0.5rem 0.75rem;
+}
