@@ -53,8 +53,8 @@
 }
 
 .sumi-credit::after {
-  content: "built with gratitude for mm by mtness and the machines";
-  font-size: 0.75rem;
+  content: "built with gratitude by mtness and the machines";
+  font-size: 0.7rem;
 }
 
 /* Center dedication statements */
@@ -97,6 +97,9 @@
   justify-content: space-between;
 }
 
+.sumi-nav-section .sumi-nav-toggle {
+  width: 38px;
+}
 .sumi-nav-section .sumi-nav-toggle svg {
   margin-right: .75rem;
 }
