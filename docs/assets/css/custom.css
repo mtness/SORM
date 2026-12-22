@@ -76,12 +76,15 @@
   background-color: rgba(37, 43, 56, 0.4);
 }
 
-/* Make regular nav items look like submenu items (without chevron) */
-.sumi-nav-list li:not(:has(ul)) {
-  padding-left: 1rem;
+/* Ensure all nav items have consistent alignment */
+.sumi-nav-list li > a,
+.sumi-nav-list li > details > summary {
+  display: block;
+  padding: 0.4rem 0.75rem;
 }
 
-.sumi-nav-list li:not(:has(ul)) > a {
-  display: block;
-  padding: 0.5rem 0.75rem;
+/* Remove chevron from regular items (they don't have submenus anyway) */
+.sumi-nav-list li:not(:has(ul)) > a::before,
+.sumi-nav-list li:not(:has(ul)) > a::after {
+  display: none;
 }
