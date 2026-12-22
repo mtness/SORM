@@ -76,21 +76,23 @@
   background-color: rgba(37, 43, 56, 0.4);
 }
 
-/* Make all nav items consistent - same padding and spacing */
+/* Make all nav items visually consistent - same padding, spacing, and alignment */
 .sumi-nav-list li {
   margin-block-start: 0 !important;
   margin-block-end: 0 !important;
 }
 
+/* Both simple links and expandable sections get same padding */
 .sumi-nav-list li > a,
 .sumi-nav-list li > details > summary {
   display: flex;
   align-items: center;
-  padding: 0.4rem 0.75rem;
+  padding: 0.5rem 0.75rem;
   margin: 0;
+  min-height: 2.25rem;
 }
 
-/* Position SVG chevrons on the right using flexbox */
+/* Expandable sections: position chevron on the right */
 .sumi-nav-list li > details > summary {
   justify-content: space-between;
 }
@@ -98,9 +100,4 @@
 .sumi-nav-list li > details > summary .sumi-chevron {
   margin-left: auto;
   flex-shrink: 0;
-}
-
-/* Ensure submenu items don't have extra left padding */
-.sumi-nav-list li:has(ul) > details > summary {
-  padding-left: 0.75rem;
 }
