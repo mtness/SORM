@@ -21,9 +21,9 @@ sections:
     title: "Entry Points"
     columns: 3
     items:
-      - {icon: home, title: "Basics", text: "Simple, metaphor-driven entry point for absolute beginners.", link: basics/README.md}
+      - {icon: book-open, title: "Basics", text: "Simple, metaphor-driven entry point for absolute beginners.", link: basics/README.md}
       - {icon: globe, title: "Bridges", text: "Accessible introductions to ΨORM for different worldviews and traditions.", link: bridges-overview.md}
-      - {icon: flask, title: "Case Studies", text: "Anonymized observations from applied practices.", link: case-studies.md}
+      - {icon: search, title: "Case Studies", text: "Anonymized observations from applied practices.", link: case-studies.md}
       - {icon: compass, title: "Master Index", text: "Complete navigation to all 33 canonical sections, parts, and supplementary materials.", link: MASTER-INDEX.md}
       - {icon: book, title: "Core Thesis", text: "1–2 page summary of the central claims, differentiators, and testable predictions.", link: core-thesis.md}
       - {icon: library, title: "Glossary", text: "Definitions of key terms, including operational definitions.", link: glossary.md}
