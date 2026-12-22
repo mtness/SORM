@@ -69,3 +69,9 @@
   border-radius: 8px;
   padding: 2rem 1rem;
 }
+
+/* Dark mode: darker blue background for dedication statements */
+[data-md-color-scheme="slate"] .md-content p:last-child em:only-child,
+[data-md-color-scheme="slate"] .sumi-article p:last-child em:only-child {
+  background-color: rgba(37, 43, 56, 0.4);
+}
