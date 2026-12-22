@@ -69,10 +69,10 @@ If you use AI to assist with your contribution, you must include the following i
 
 ΨORM is a seed document. It is intended to grow — but it must grow from its own roots. External influences that are not compatible with the model will be rejected, regardless of the tool used to generate them.
 
-This policy ensures that:
-1. **Transparency** — AI use is disclosed.
-2. **Integrity** — The framework remains coherent.
-3. **Accountability** — Contributors are responsible for their content, not the AI.
+This policy ensures that:  
+1. **Transparency** — AI use is disclosed.  
+2. **Integrity** — The framework remains coherent.  
+3. **Accountability** — Contributors are responsible for their content, not the AI.  
 
 *AI is a powerful tool. But ΨORM is a human framework. Keep the human in the loop, and keep the framework intact.*
 
@@ -93,4 +93,4 @@ All contributions will be reviewed by the maintainer (Robert Vannrox). Future ma
 
 ---
 
-*This is a living document. May it serve the curious.*   
+> *This is a living document. May it serve the curious.*   

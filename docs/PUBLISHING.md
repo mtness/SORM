@@ -201,6 +201,13 @@ SORM/
 └── site/                    # Generated site (don't edit)
 ```
 
+## Why `docs/` is Necessary
+
+1. It Contains All Your Site Content
+2. MkDocs Configuration Points to It
+3. Keeps Root Directory Clean
+
+
 ## Quick Reference
 
 | Task | Command |

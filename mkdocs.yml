@@ -129,10 +129,9 @@ nav:
   - Glossary: glossary.md
   - Project:
     - License: LICENSE.md
-    - Contributing: CONTRIBUTING.md
     - Code of Conduct: CODE_OF_CONDUCT.md
     - Security: SECURITY.md
-    - Changelog: CHANGELOG.md
+    - Contributing: CONTRIBUTING.md
     - Roadmap: ROADMAP.md
     - Publishing Guide: PUBLISHING.md
 markdown_extensions:
