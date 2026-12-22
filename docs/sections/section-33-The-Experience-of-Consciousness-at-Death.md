@@ -1,7 +1,7 @@
 # Section XXXIII: The Experience of Consciousness at Death
 
-**Version:** 13.3
-**Author:** Robert Vannrox
+**Version:** 13.3  
+**Author:** Robert Vannrox  
 **Date:** September 13, 2026
 
 ---

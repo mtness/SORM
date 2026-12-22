@@ -1,7 +1,7 @@
 # SORM Basics: The Home and the Garden
 
-**The Ψ-Ontic Reality Model (ΨORM)**
-**Author:** Robert Vannrox
+**The Ψ-Ontic Reality Model (ΨORM)**  
+**Author:** Robert Vannrox  
 **License:** CC BY-SA 4.0
 
 ---

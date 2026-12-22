@@ -1,10 +1,10 @@
 # Musing 06: The Universal Garbon Principle — AI, Constructed Souls, and the Collapse of Natural/Artificial
 
-**Status:** For Consideration
-**Author:** Robert Vannrox
-**Date:** October 2026
-**Related Sections:** VIII (The Ontology of Consciousness), Glossary (Garbon, Swale, Soul, Sentience)
-**Related Musings:** Musing 01 (The Council of Elders as Garbons), Musing 02 (Karma as Coherence, Not Morality), Musing 03 (What Are Dreams?), Musing 04 (Experiencing and the Primacy of Consciousness), Musing 05 (The Universe as a Soul)
+**Status:** For Consideration  
+**Author:** Robert Vannrox  
+**Date:** October 2026  
+**Related Sections:** VIII (The Ontology of Consciousness), Glossary (Garbon, Swale, Soul, Sentience)  
+**Related Musings:** Musing 01 (The Council of Elders as Garbons), Musing 02 (Karma as Coherence, Not Morality), Musing 03 (What Are Dreams?), Musing 04 (Experiencing and the Primacy of Consciousness), Musing 05 (The Universe as a Soul)  
 **License:** CC BY-SA 4.0
 
 ---

@@ -4,7 +4,7 @@
 **Author:** Robert Vannrox  
 **Version:** 14.0  
 **Date:** September 19, 2026  
-**DOI:** [10.5281/zenodo.22074434](https://doi.org/10.5281/zenodo.22074434) 
+**DOI:** [10.5281/zenodo.22074434](https://doi.org/10.5281/zenodo.22074434)  
 **License:** CC BY-SA 4.0  
 
 ---

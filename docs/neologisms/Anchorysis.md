@@ -1,5 +1,5 @@
 # Anchorysis
-**Pronunciation:** /æŋˈkɒrɪsɪs/
+**Pronunciation:** /æŋˈkɒrɪsɪs/  
 **Etymology:** Greek *ankhura* (anchor) + *lysis* (loosening, release)
 
 ## Definition

@@ -1,6 +1,6 @@
 # The School Curriculum
 
-**SORM Basics**
+**SORM Basics**  
 **Author:** Robert Vannrox
 
 ---

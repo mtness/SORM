@@ -1,7 +1,7 @@
 # Note: On the Origin of Neologisms
 
-**Date:** October 2026
-**Status:** Field Note / Linguistic Record
+**Date:** October 2026  
+**Status:** Field Note / Linguistic Record  
 **Related Concepts:** SORM Lexicon, Precision Terms, The Translation Problem
 
 ---

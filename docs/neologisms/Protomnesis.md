@@ -1,5 +1,5 @@
 # Protomnesis
-**Pronunciation:** /ˌprəʊtɒmˈniːsɪs/
+**Pronunciation:** /ˌprəʊtɒmˈniːsɪs/  
 **Etymology:** Greek *pro* (before / forward) + *mnesis* (memory)
 
 ## Definition

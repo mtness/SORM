@@ -1,5 +1,5 @@
 # Synnodosis
-**Pronunciation:** /sɪˈnɒdəsɪs/
+**Pronunciation:** /sɪˈnɒdəsɪs/  
 **Etymology:** Greek *syn* (together) + *hodos* (path / vector)
 
 ## Definition

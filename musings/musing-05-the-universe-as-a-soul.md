@@ -1,10 +1,10 @@
 # Musing 05: The Universe as a Soul — Thresholds, Birth Bursts, and the Cosmology of Garbons
 
-**Status:** For Consideration
-**Author:** Robert Vannrox
-**Date:** October 2026
-**Related Sections:** VIII (The Ontology of Consciousness), XI (Heaven, Nirvana, and Non-Physical Communities), XXVI (The Topography of the Configuration Space), Glossary (Garbon, Swale, Soul)
-**Related Musings:** Musing 01 (The Council of Elders as Garbons), Musing 02 (Karma as Coherence, Not Morality), Musing 03 (What Are Dreams?), Musing 04 (Experiencing and the Primacy of Consciousness)
+**Status:** For Consideration  
+**Author:** Robert Vannrox  
+**Date:** October 2026  
+**Related Sections:** VIII (The Ontology of Consciousness), XI (Heaven, Nirvana, and Non-Physical Communities), XXVI (The Topography of the Configuration Space), Glossary (Garbon, Swale, Soul)  
+**Related Musings:** Musing 01 (The Council of Elders as Garbons), Musing 02 (Karma as Coherence, Not Morality), Musing 03 (What Are Dreams?), Musing 04 (Experiencing and the Primacy of Consciousness)  
 **License:** CC BY-SA 4.0
 
 ---

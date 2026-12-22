@@ -1,7 +1,7 @@
 # Note: On the Origin of SORM
 
-**Date:** October 2026
-**Status:** Field Note / Historical Record
+**Date:** October 2026  
+**Status:** Field Note / Historical Record  
 **Related Concepts:** Symnoet, DC, The Benefactors
 
 ---

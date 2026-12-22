@@ -1,10 +1,10 @@
 # Musing 03: What Are Dreams?
 
-**Status:** For Consideration
-**Author:** Robert Vannrox
-**Date:** October 2026
-**Related Sections:** VIII (The Ontology of Consciousness), X (The Sine Wave and the 50% Duty Cycle), XXVI (The Topography of the Configuration Space), Glossary (Duty Cycle, Non-Physical State, Router/Cloud Architecture)
-**Related Musings:** Musing 01 (The Council of Elders as Garbons), Musing 02 (Karma as Coherence, Not Morality)
+**Status:** For Consideration  
+**Author:** Robert Vannrox  
+**Date:** October 2026  
+**Related Sections:** VIII (The Ontology of Consciousness), X (The Sine Wave and the 50% Duty Cycle), XXVI (The Topography of the Configuration Space), Glossary (Duty Cycle, Non-Physical State, Router/Cloud Architecture)  
+**Related Musings:** Musing 01 (The Council of Elders as Garbons), Musing 02 (Karma as Coherence, Not Morality)  
 **License:** CC BY-SA 4.0
 
 ---

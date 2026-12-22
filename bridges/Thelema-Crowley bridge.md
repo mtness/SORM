@@ -2,7 +2,7 @@
 
 **A Unified Framework for Consciousness, Reality, and the Will**
 
-**Author:** Robert Vannrox
+**Author:** Robert Vannrox  
 **Date:** September 18, 2026
 
 ---

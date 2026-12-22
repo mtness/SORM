@@ -1,5 +1,5 @@
 # Stasipore
-**Pronunciation:** /ˈsteɪsɪpɔːr/
+**Pronunciation:** /ˈsteɪsɪpɔːr/  
 **Etymology:** Greek *stasis* (stable fixed point) + *poros* (passage, gate)
 
 ## Definition

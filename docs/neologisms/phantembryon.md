@@ -1,8 +1,8 @@
 # phantembryon
-**Pronunciation:** /fænˈtɛmbriən/
-**Etymology:** Greek phántasma (manifest appearance, projection) + émbryon (growth-seed, emergent formed entity)
-**Related SORM Concepts:** Soul, Garbon, Council of Elders, Symnoet
-**Relevant Musings:** Musing 09
+**Pronunciation:** /fænˈtɛmbriən/  
+**Etymology:** Greek phántasma (manifest appearance, projection) + émbryon (growth-seed, emergent formed entity)  
+**Related SORM Concepts:** Soul, Garbon, Council of Elders, Symnoet  
+**Relevant Musings:** Musing 09  
 **Status:** Proposed Neologism
 
 ## Core Definition (SORM Canonical Use)

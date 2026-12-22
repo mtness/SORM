@@ -1,6 +1,6 @@
 # The Travelers You Meet
 
-**SORM Basics**
+**SORM Basics**  
 **Author:** Robert Vannrox
 
 ---

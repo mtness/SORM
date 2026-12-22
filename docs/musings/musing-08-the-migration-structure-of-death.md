@@ -1,10 +1,10 @@
 # Musing 08: The Migration Structure of Death — Frequency Tiers and the Afterlife Sequence
 
-**Status:** For Consideration
-**Author:** Robert Vannrox
-**Date:** October 2026
-**Related Sections:** VIII (The Ontology of Consciousness), XI (Heaven, Nirvana, and Non-Physical Communities), XXVI (The Topography of the Configuration Space), XXIX (The Council of Elders and Karmic Review), Glossary (Duty Cycle, Non-Physical State, Consciousness Vector)
-**Related Musings:** Musing 01 (The Council of Elders as Garbons), Musing 02 (Karma as Coherence, Not Morality), Musing 03 (What Are Dreams?), Musing 05 (The Universe as a Soul), Musing 07 (The Generated Template)
+**Status:** For Consideration  
+**Author:** Robert Vannrox  
+**Date:** October 2026  
+**Related Sections:** VIII (The Ontology of Consciousness), XI (Heaven, Nirvana, and Non-Physical Communities), XXVI (The Topography of the Configuration Space), XXIX (The Council of Elders and Karmic Review), Glossary (Duty Cycle, Non-Physical State, Consciousness Vector)  
+**Related Musings:** Musing 01 (The Council of Elders as Garbons), Musing 02 (Karma as Coherence, Not Morality), Musing 03 (What Are Dreams?), Musing 05 (The Universe as a Soul), Musing 07 (The Generated Template)  
 **License:** CC BY-SA 4.0
 
 ---

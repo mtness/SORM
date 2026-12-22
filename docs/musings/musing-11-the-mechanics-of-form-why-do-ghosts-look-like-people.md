@@ -3,7 +3,7 @@
 **Status:** For Consideration  
 **Author:** Robert Vannrox   
 **Date:** November 2026   
-**Related Sections:** VIII (The Ontology of Consciousness), XVII (Anomalous Phenomena), Glossary (Psychosheath, Corthexus, Basinostate)
+**Related Sections:** VIII (The Ontology of Consciousness), XVII (Anomalous Phenomena), Glossary (Psychosheath, Corthexus, Basinostate)  
 **Related Musings:** Musing 10 (The Problem of the Other), Musing 09 (The External Template)     
 **License:** CC BY-SA 4.0     
 

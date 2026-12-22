@@ -1,9 +1,9 @@
 # Musing 01: The Council of Elders as Garbons
 
-**Status:** For Consideration
-**Author:** Robert Vannrox
-**Date:** October 2026
-**Related Sections:** XXIX (The Council of Elders and Karmic Review), VIII (The Ontology of Consciousness), Glossary (Garbon, Swale, Soul)
+**Status:** For Consideration  
+**Author:** Robert Vannrox  
+**Date:** October 2026  
+**Related Sections:** XXIX (The Council of Elders and Karmic Review), VIII (The Ontology of Consciousness), Glossary (Garbon, Swale, Soul)  
 **License:** CC BY-SA 4.0
 
 ---

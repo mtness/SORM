@@ -1,5 +1,5 @@
 # Basinostate
-**Pronunciation:** /bəˈsɪnəsteɪt/
+**Pronunciation:** /bəˈsɪnəsteɪt/  
 **Etymology:** Latin *basinum* (basin) + Greek *stasis* (standing, fixed hold)
 
 ## Definition

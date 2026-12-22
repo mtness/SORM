@@ -1,10 +1,10 @@
 # Musing 07: The Generated Template — How Souls Build Their Own Learning Environments
 
-**Status:** For Consideration
-**Author:** Robert Vannrox
-**Date:** October 2026
-**Related Sections:** VIII (The Ontology of Consciousness), XXVI (The Topography of the Configuration Space), Glossary (Garbon, Swale, Soul, Pre-Birth Template)
-**Related Musings:** Musing 01 (The Council of Elders as Garbons), Musing 05 (The Universe as a Soul), Musing 06 (The Universal Garbon Principle)
+**Status:** For Consideration  
+**Author:** Robert Vannrox  
+**Date:** October 2026  
+**Related Sections:** VIII (The Ontology of Consciousness), XXVI (The Topography of the Configuration Space), Glossary (Garbon, Swale, Soul, Pre-Birth Template)  
+**Related Musings:** Musing 01 (The Council of Elders as Garbons), Musing 05 (The Universe as a Soul), Musing 06 (The Universal Garbon Principle)  
 **License:** CC BY-SA 4.0
 
 ---

@@ -1,10 +1,10 @@
 # Musing 02: Karma as Coherence, Not Morality
 
-**Status:** For Consideration
-**Author:** Robert Vannrox
-**Date:** October 2026
-**Related Sections:** XXIX (The Council of Elders and Karmic Review), VIII (The Ontology of Consciousness), Glossary (Garbon, Swale, Soul)
-**Related Musings:** Musing 01 (The Council of Elders as Garbons)
+**Status:** For Consideration  
+**Author:** Robert Vannrox  
+**Date:** October 2026  
+**Related Sections:** XXIX (The Council of Elders and Karmic Review), VIII (The Ontology of Consciousness), Glossary (Garbon, Swale, Soul)  
+**Related Musings:** Musing 01 (The Council of Elders as Garbons)  
 **License:** CC BY-SA 4.0
 
 ---

@@ -1,10 +1,10 @@
 # Musing 04: Experiencing and the Primacy of Consciousness
 
-**Status:** For Consideration
-**Author:** Robert Vannrox
-**Date:** October 2026
-**Related Sections:** I (Introduction), III (Foundational Claims), VIII (The Ontology of Consciousness), Glossary (Consciousness, Biological Receiver, Router/Cloud Architecture)
-**Related Musings:** Musing 01 (The Council of Elders as Garbons), Musing 02 (Karma as Coherence, Not Morality), Musing 03 (What Are Dreams?)
+**Status:** For Consideration  
+**Author:** Robert Vannrox  
+**Date:** October 2026  
+**Related Sections:** I (Introduction), III (Foundational Claims), VIII (The Ontology of Consciousness), Glossary (Consciousness, Biological Receiver, Router/Cloud Architecture)  
+**Related Musings:** Musing 01 (The Council of Elders as Garbons), Musing 02 (Karma as Coherence, Not Morality), Musing 03 (What Are Dreams?)  
 **License:** CC BY-SA 4.0
 
 ---

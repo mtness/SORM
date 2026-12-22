@@ -1,8 +1,8 @@
 # toponarch
-**Pronunciation:** /təˈpɒnɑːrk/
-**Etymology:** Greek tópos (place, configured locus / template) + árkhos (steward, administrator)
-**Related SORM Concepts:** Ektoplax, Council of Elders, Configuration Space
-**Relevant Musings:** Musing 09
+**Pronunciation:** /təˈpɒnɑːrk/  
+**Etymology:** Greek tópos (place, configured locus / template) + árkhos (steward, administrator)  
+**Related SORM Concepts:** Ektoplax, Council of Elders, Configuration Space  
+**Relevant Musings:** Musing 09  
 **Status:** Proposed Neologism
 
 ## Core Definition (SORM Canonical Use)

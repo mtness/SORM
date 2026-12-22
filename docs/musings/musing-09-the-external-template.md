@@ -1,10 +1,10 @@
 # Musing 09: The External Template — Why the Learning Environment Must Lie Outside the Soul
 
-**Status:** For Consideration
-**Author:** Robert Vannrox
-**Date:** October 2026
-**Related Sections:** VIII (The Ontology of Consciousness), XXVI (The Topography of the Configuration Space), XXIX (The Council of Elders and Karmic Review), Glossary (Garbon, Swale, Soul, Pre-Birth Template)
-**Related Musings:** Musing 01 (The Council of Elders as Garbons), Musing 02 (Karma as Coherence, Not Morality), Musing 05 (The Universe as a Soul), Musing 07 (The Generated Template), Musing 08 (The Migration Structure of Death)
+**Status:** For Consideration  
+**Author:** Robert Vannrox  
+**Date:** October 2026  
+**Related Sections:** VIII (The Ontology of Consciousness), XXVI (The Topography of the Configuration Space), XXIX (The Council of Elders and Karmic Review), Glossary (Garbon, Swale, Soul, Pre-Birth Template)  
+**Related Musings:** Musing 01 (The Council of Elders as Garbons), Musing 02 (Karma as Coherence, Not Morality), Musing 05 (The Universe as a Soul), Musing 07 (The Generated Template), Musing 08 (The Migration Structure of Death)  
 **License:** CC BY-SA 4.0
 
 ---

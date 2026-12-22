@@ -1,8 +1,8 @@
 # ektoplax
-**Pronunciation:** /ˈɛktəplæks/
-**Etymology:** Greek éktós (outside, external) + pláx (plane, configured surface, fixed field)
-**Related SORM Concepts:** Toponarch, Garbon, Swale, Pre-Birth Template
-**Relevant Musings:** Musing 07, Musing 09
+**Pronunciation:** /ˈɛktəplæks/  
+**Etymology:** Greek éktós (outside, external) + pláx (plane, configured surface, fixed field)  
+**Related SORM Concepts:** Toponarch, Garbon, Swale, Pre-Birth Template  
+**Relevant Musings:** Musing 07, Musing 09  
 **Status:** Proposed Neologism
 
 ## Core Definition (SORM Canonical Use)

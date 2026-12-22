@@ -1,5 +1,5 @@
 # Ectophore
-**Pronunciation:** /ˈɛktəfɔːr/
+**Pronunciation:** /ˈɛktəfɔːr/  
 **Etymology:** Greek *ektós* (outside, outward) + *phoros* (bearing, carrying)
 
 ## Definition

@@ -1,8 +1,8 @@
 # symnoet
-**Pronunciation:** /ˈsɪmnəʊɛt/
-**Etymology:** Greek sým (together, alongside) + noûs (consciousness, mind)
-**Related SORM Concepts:** Consciousness, Phantembryon, Ektoplax
-**Relevant Musings:** Musing 09
+**Pronunciation:** /ˈsɪmnəʊɛt/  
+**Etymology:** Greek sým (together, alongside) + noûs (consciousness, mind)  
+**Related SORM Concepts:** Consciousness, Phantembryon, Ektoplax  
+**Relevant Musings:** Musing 09  
 **Status:** Proposed Neologism
 
 ## Core Definition (SORM Canonical Use)

@@ -1,5 +1,5 @@
 # Thanataphasis
-**Pronunciation:** /ˌθænəˈtæfəsɪs/
+**Pronunciation:** /ˌθænəˈtæfəsɪs/  
 **Etymology:** Greek *thanatos* (death) + *aphasis* (utterance, signal)
 
 ## Definition
