@@ -13,26 +13,27 @@ nav:
   - Predictions: predictions.md
   - Ah-Hah: ah-hah.md
   - Bridges:
-    - Agnosticism-Atheism: bridges/Agnosticism-Atheism bridge.md
-    - Baha'i: bridges/Baha'i bridge.md
-    - Buddhism: bridges/Buddhism bridge.md
-    - Christian: bridges/Christian bridge.md
-    - Confucianism: bridges/Confucianism bridge.md
-    - Daoism: bridges/Daoism bridge.md
-    - Existentialism-Absurdism: bridges/Existentialism-Absurdism bridge.md
-    - Golden-Dawn: bridges/Golden-Dawn bridge.md
-    - Hinduism: bridges/Hinduism bridge.md
-    - Islam: bridges/Islam bridge.md
-    - Jainism: bridges/Jainism bridge.md
-    - Materialism: bridges/Materialism bridge.md
-    - New Age: bridges/New Age bridge.md
-    - Psychedelic-Science: bridges/Psychedelic-Science bridge.md
-    - Secular-Humanism: bridges/Secular-Humanism bridge.md
-    - Shinto: bridges/Shinto bridge.md
-    - Sikhism: bridges/Sikhism bridge.md
-    - Stoicism: bridges/Stoicism bridge.md
-    - Thelema-Crowley: bridges/Thelema-Crowley bridge.md
-    - Witchcraft-Wicca: bridges/Witchcraft-Wicca bridge.md
+    - Agnosticism-Atheism: "bridges/Agnosticism-Atheism bridge.md"
+    - Baha'i: "bridges/Baha'i bridge.md"
+    - Buddhism: "bridges/Buddhism bridge.md"
+    - Christian: "bridges/Christian bridge.md"
+    - Confucianism: "bridges/Confucianism bridge.md"
+    - Daoism: "bridges/Daoism bridge.md"
+    - Existentialism-Absurdism: "bridges/Existentialism-Absurdism bridge.md"
+    - Golden-Dawn: "bridges/Golden-Dawn bridge.md"
+    - Hinduism: "bridges/Hinduism bridge.md"
+    - Islam: "bridges/Islam bridge.md"
+    - Jainism: "bridges/Jainism bridge.md"
+    - Judaism: "bridges/Judaism bridge.md"
+    - Materialism: "bridges/Materialism bridge.md"
+    - New Age: "bridges/New Age bridge.md"
+    - Psychedelic-Science: "bridges/Psychedelic-Science bridge.md"
+    - Secular-Humanism: "bridges/Secular-Humanism bridge.md"
+    - Shinto: "bridges/Shinto bridge.md"
+    - Sikhism: "bridges/Sikhism bridge.md"
+    - Stoicism: "bridges/Stoicism bridge.md"
+    - Thelema-Crowley: "bridges/Thelema-Crowley bridge.md"
+    - Witchcraft-Wicca: "bridges/Witchcraft-Wicca bridge.md"
 markdown_extensions:
   - pymdownx.arithmatex:
       generic: true

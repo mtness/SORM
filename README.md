@@ -20,7 +20,7 @@ This work is not a hobby. It is not a commercial product. It is a legacy — a s
 
 ΨORM is a comprehensive framework. Not everyone approaches it from the same starting point.
 
-**If you are new to SORM:** Start with the **[Basics](./basics/)**. It uses simple metaphors (The Home and the Garden) to explain the core mechanics without technical jargon.
+**If you are new to SORM:** Start with the **[Basics](./basics/README.md)**. It uses simple metaphors (The Home and the Garden) to explain the core mechanics without technical jargon.
 
 **If you come from a specific tradition:** Start with the bridge that matches your background:
 
@@ -57,15 +57,15 @@ Each bridge presents ΨORM in the language and concepts of your tradition. It is
 
 | Document / Folder | Description |
 |----------|-------------|
-| **[Basics](./basics/)** | The simple, metaphor-driven entry point for absolute beginners. |
+| **[Basics](./basics/README.md)** | The simple, metaphor-driven entry point for absolute beginners. |
 | **[Core Thesis](./core-thesis.md)** | 1–2 page summary of ΨORM's central claims, differentiators, and testable predictions. |
 | **[MASTER-INDEX.md](./MASTER-INDEX.md)** | Complete navigation to all 33 canonical sections. |
 | **[Glossary](./glossary.md)** | Definitions of key terms, including operational definitions. |
 | **[Mathematical Formalization](./mathematical-formalization.md)** | Standalone document with numbered equations and derivations. |
 | **[Bridges](./bridges-overview.md)** | Accessible introductions to ΨORM for different worldviews. |
-| **[Musings](./musings/)** | Non-canonical explorations, extensions, and speculative interpretations. |
-| **[Neologisms](./neologisms/)** | The formal, precision technical vocabulary (The SORM Lexicon). |
-| **[Notes](./notes/)** | The raw quarry. Unfiltered field notes, DC transmissions, and hypotheses. |
+| **[Musings](./musings/README.md)** | Non-canonical explorations, extensions, and speculative interpretations. |
+| **[Neologisms](./neologisms/README.md)** | The formal, precision technical vocabulary (The SORM Lexicon). |
+| **[Notes](./notes/README.md)** | The raw quarry. Unfiltered field notes, DC transmissions, and hypotheses. |
 
 ---
 
